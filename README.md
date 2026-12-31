@@ -1,5 +1,7 @@
 # Lab Loan Desk: CSC337 Lab Final (Next.js frontend)
 
+> The exam did not provide an API base URL, so `API_BASE_URL` points to a stand-in API with the same endpoints, status codes and test users (`student1`/`staff1`, password `pass1234`). It is served by this same app at `/api/v1/*` (`src/app/api/v1/[...path]/route.ts`), so the Vercel deployment is self-contained. Locally, `npm run mock-api` runs the same stand-in on port 4000.
+
 Aliza, FA23-BCS-014 | Variant 0: Lab equipment (A) / Loan (B) / 409 "Not enough units left"
 
 ## 1. Run locally

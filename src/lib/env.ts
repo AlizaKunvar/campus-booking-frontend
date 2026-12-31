@@ -2,7 +2,9 @@
 export class ApiConfigError extends Error {}
 
 export function apiBase(): string {
-  const raw = process.env.API_BASE_URL ?? "";
+  const raw =
+    process.env.API_BASE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "");
   return raw.replace(/\/+$/, "").replace(/\/api\/v1$/, "");
 }
 
