@@ -70,4 +70,4 @@ http.createServer(async (req, res) => {
     return send(res, 200, b);
   }
   send(res, 404, { message: "Not found" });
-}).listen(4000, () => console.log("mock API on http://localhost:4000"));
+}).listen(process.env.PORT || 4000, () => console.log("mock API running"));
