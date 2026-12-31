@@ -1,0 +1,16 @@
+$ curl -i -H "x-correlation-id: exam-FA23-BCS-014" http://localhost:3000/api/health
+HTTP/1.1 200 OK
+x-correlation-id: exam-FA23-BCS-014
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+content-type: application/json
+Date: Thu, 31 Dec 2026 03:03:54 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+Transfer-Encoding: chunked
+
+{"status":"ok","uptime":19.272403485,"timestamp":"2026-12-31T03:03:54.710Z","dependencies":{"api":"up"}}
+
+--- server log lines containing this correlation ID (pino) ---
+{"level":30,"time":"2026-12-31T03:03:54.705Z","service":"campus-booking-frontend","correlationId":"exam-FA23-BCS-014","method":"GET","path":"/api/health","msg":"request received"}
+{"level":30,"time":"2026-12-31T03:03:54.706Z","service":"campus-booking-frontend","correlationId":"exam-FA23-BCS-014","msg":"checking API dependency"}
+{"level":30,"time":"2026-12-31T03:03:54.711Z","service":"campus-booking-frontend","correlationId":"exam-FA23-BCS-014","status":200,"durationMs":6,"msg":"request completed"}

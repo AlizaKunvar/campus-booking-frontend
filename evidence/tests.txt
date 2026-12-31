@@ -1,0 +1,14 @@
+
+> campus-booking-frontend@1.0.0 test
+> jest --runInBand
+
+PASS __tests__/BookingForm.test.tsx
+PASS __tests__/ResourceCard.test.tsx
+PASS __tests__/health.test.ts
+PASS __tests__/normalize.test.ts
+
+Test Suites: 4 passed, 4 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        1.571 s, estimated 2 s
+Ran all test suites.
